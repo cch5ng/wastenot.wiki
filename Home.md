@@ -16,4 +16,8 @@ The postgresql way of doing it seems to be store the date/time using timestamptz
 
    * then when want to get the user's timezone, use given function `timezone(zone, timestamp)`
 
-Ref https://www.postgresqltutorial.com/postgresql-timestamp/
+**Ref**
+
+* https://www.postgresqltutorial.com/postgresql-timestamp/
+
+* https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
