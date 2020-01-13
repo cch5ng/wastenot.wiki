@@ -1,5 +1,7 @@
 * https://www.usda.gov/media/blog/2013/06/27/you-toss-food-wait-check-it-out
 
+* https://www.fda.gov/consumers/consumer-updates/confused-date-labels-packaged-foods
+
 ------
 
 * https://www.epa.gov/recycle/reducing-wasted-food-home
