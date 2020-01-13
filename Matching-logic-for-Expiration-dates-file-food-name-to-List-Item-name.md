@@ -2,6 +2,12 @@ brainstorm of possibilities
 
 * use react select/creatable option so when a user starts to input a shopping list item, it is going to offer up the closest options by default but the user can still type something new inside
 
+   * possibly set up a training test where the user inputs a sample shopping list or 2 at the very beginning and then goes through a mapping/training validation process
+
+      * enter the shopping list item and there should be a react select component for that row which automatically selects the best match but the user can change it and save the mapping
+
+      * if this method is used, then probably mappings need to be saved to the database; would that also mean that the expiration dates need to be saved to the database
+
    * what if there is a partial match but it is still not accurate? should the user need to validate that?
 
    * what if majority of what they buy doesn't have a substring match with expiration rule but there are still mappings? how to deal with that
