@@ -1,0 +1,1 @@
+how do you handle calculations where there is a date range? just make the calculate for the front of the date range or the middle of the date range?
