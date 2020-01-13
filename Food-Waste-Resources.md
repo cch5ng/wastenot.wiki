@@ -1,0 +1,6 @@
+* https://www.epa.gov/recycle/reducing-wasted-food-home
+
+* https://www.epa.gov/sustainable-management-food/food-too-good-waste-implementation-guide-and-toolkit
+
+* https://www.epa.gov/sustainable-management-food/tools-preventing-and-diverting-wasted-food
+
