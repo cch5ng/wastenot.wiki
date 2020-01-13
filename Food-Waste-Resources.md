@@ -4,3 +4,5 @@
 
 * https://www.epa.gov/sustainable-management-food/tools-preventing-and-diverting-wasted-food
 
+* http://warren.cce.cornell.edu/food-nutrition/food-safety-storage/food-dating
+
