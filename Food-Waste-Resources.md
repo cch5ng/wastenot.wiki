@@ -16,3 +16,5 @@
 
 * https://www.usda.gov/media/blog/2015/04/02/new-usda-foodkeeper-app-your-new-tool-smart-food-storage
 
+* https://www.consumerreports.org/food-safety/how-to-tell-whether-expired-food-is-safe-to-eat/
+
