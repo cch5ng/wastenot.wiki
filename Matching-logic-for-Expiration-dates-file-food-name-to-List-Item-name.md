@@ -24,5 +24,11 @@ brainstorm of possibilities
 
    * look a little into: https://stackoverflow.com/questions/10558465/memcached-vs-redis
 
+   * https://devcenter.heroku.com/articles/heroku-redis
+
+   * https://elements.heroku.com/addons/heroku-redis
+
+   * https://redis.io/
+
 * also want to consider how to allow matching for frozen items vs refrigerated items
 
