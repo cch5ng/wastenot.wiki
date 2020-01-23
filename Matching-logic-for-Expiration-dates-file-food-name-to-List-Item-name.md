@@ -16,5 +16,9 @@ brainstorm of possibilities
 
 * highest number of common words match
 
+* there should be an alternative matching method like maybe I should store a list of alternate keywords
+
+   * so the matching algorithm should first do highest substring match and if there is no match, then do a keywords match (substring on keywords)
+
 * also want to consider how to allow matching for frozen items vs refrigerated items
 
