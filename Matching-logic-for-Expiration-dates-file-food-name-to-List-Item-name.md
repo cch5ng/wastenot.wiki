@@ -20,5 +20,9 @@ brainstorm of possibilities
 
    * so the matching algorithm should first do highest substring match and if there is no match, then do a keywords match (substring on keywords)
 
+   * but if each expiration category has its own array of keyWords, this is not really an efficient method of lookup; I feel like I need another data structure with just a flat array of keywords to do a faster lookup against the expiration categories; not sure if this should be in a database or in something more static like redis
+
+   * look a little into: https://stackoverflow.com/questions/10558465/memcached-vs-redis
+
 * also want to consider how to allow matching for frozen items vs refrigerated items
 
