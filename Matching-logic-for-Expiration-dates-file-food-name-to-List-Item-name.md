@@ -4,7 +4,7 @@ brainstorm of possibilities
 
    * possibly set up a training test where the user inputs a sample shopping list or 2 at the very beginning and then goes through a mapping/training validation process
 
-      * enter the shopping list item and there should be a react select component for that row which automatically selects the best match but the user can change it and save the mapping
+      * enter the shopping list item and there should be a react select component for that row which automatically selects the best match but the user can change it and save the mapping or user can select no match or user can set a manual expiration date?
 
       * if this method is used, then probably mappings need to be saved to the database; would that also mean that the expiration dates need to be saved to the database
 
@@ -15,4 +15,6 @@ brainstorm of possibilities
 * highest substring match
 
 * highest number of common words match
+
+* also want to consider how to allow matching for frozen items vs refrigerated items
 
