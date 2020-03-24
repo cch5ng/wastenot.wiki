@@ -1,3 +1,11 @@
+## video
+
+* https://www.youtube.com/watch?time_continue=25&v=_dXBibRO0SM&feature=emb_logo
+
+* https://developers.google.com/web/fundamentals/push-notifications/video
+
+## google docs (think updated about summer 2019)
+
 * https://developers.google.com/web/fundamentals/push-notifications
 
 * https://developers.google.com/web/fundamentals/push-notifications/how-push-works
