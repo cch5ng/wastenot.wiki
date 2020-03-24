@@ -17,3 +17,5 @@
 * https://developers.google.com/web/fundamentals/push-notifications/notification-behaviour
 
 * https://developers.google.com/web/fundamentals/push-notifications/common-notification-patterns
+
+* https://developers.google.com/web/fundamentals/push-notifications/faq
