@@ -69,3 +69,7 @@ https://developers.google.com/web/fundamentals/push-notifications/subscribing-a-
 * https://developers.google.com/web/fundamentals/push-notifications/faq
 
 * https://developers.google.com/web/fundamentals/push-notifications/common-issues-and-reporting-bugs
+
+## resources
+
+* https://github.com/web-push-libs/web-push
