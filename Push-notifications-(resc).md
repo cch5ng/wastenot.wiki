@@ -6,7 +6,7 @@
 
 ## notes 
 
-* high level summary (based off google docs below)
+### high level summary (based off google docs below)
 
 1 (client) subscribe user to push subscription
 
@@ -21,6 +21,18 @@
 * OR message expires
 
 5 browser receives message and dispatches a push event to service worker
+
+### user subscription 
+
+* check browser support (service worker, push api)
+
+* register service worker
+
+* get user permission to sent push messages
+
+* subscribe user to push messages
+
+
 
 ## google docs (think updated about summer 2019)
 
