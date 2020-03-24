@@ -6,9 +6,9 @@
 
 ## google docs (think updated about summer 2019)
 
-* https://developers.google.com/web/fundamentals/push-notifications
+* X-(done) https://developers.google.com/web/fundamentals/push-notifications
 
-* https://developers.google.com/web/fundamentals/push-notifications/how-push-works
+* X-(done) https://developers.google.com/web/fundamentals/push-notifications/how-push-works
 
 * https://developers.google.com/web/fundamentals/push-notifications/subscribing-a-user
 
