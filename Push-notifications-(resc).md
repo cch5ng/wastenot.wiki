@@ -16,6 +16,11 @@
 
 4 (push service) gets the push message data and stores it on its service until
 
+
+(notes: push service is 3rd party and fixed and specific to each browser; see FAQ from this topic:
+https://developers.google.com/web/fundamentals/push-notifications/subscribing-a-user
+)
+
 * message target device comes online
 
 * OR message expires
@@ -24,6 +29,9 @@
 
 ### user subscription 
 
+(notes: push api changed so that promises are returned instead of callbacks; need to check what the cur browser support on promises looks like; also if the user expects to get push messages from multiple devices, they need to grant permissions to receive messages separately from each device; desktop vs mobile)
+
+
 * check browser support (service worker, push api)
 
 * register service worker
@@ -31,6 +39,8 @@
 * get user permission to sent push messages
 
 * subscribe user to push messages
+
+* send subscription to BE server
 
 
 
