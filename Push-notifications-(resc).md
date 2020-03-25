@@ -73,3 +73,5 @@ https://developers.google.com/web/fundamentals/push-notifications/subscribing-a-
 ## resources
 
 * https://github.com/web-push-libs/web-push
+
+* https://caniuse.com/#feat=serviceworkers
