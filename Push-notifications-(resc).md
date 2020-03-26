@@ -50,19 +50,21 @@ https://developers.google.com/web/fundamentals/push-notifications/subscribing-a-
 
 * X-(done) https://developers.google.com/web/fundamentals/push-notifications/how-push-works
 
-* https://developers.google.com/web/fundamentals/push-notifications/subscribing-a-user
+* X-(done) https://developers.google.com/web/fundamentals/push-notifications/subscribing-a-user
 
-* https://developers.google.com/web/fundamentals/push-notifications/permission-ux
+* (TODO) https://developers.google.com/web/fundamentals/push-notifications/permission-ux
 
-* https://developers.google.com/web/fundamentals/push-notifications/sending-messages-with-web-push-libraries
+* X-(done) https://developers.google.com/web/fundamentals/push-notifications/sending-messages-with-web-push-libraries
 
 * https://developers.google.com/web/fundamentals/push-notifications/web-push-protocol
 
-* https://developers.google.com/web/fundamentals/push-notifications/handling-messages
+   * think this is more informational and most of these steps should be abstracted by web-push lib
 
-* https://developers.google.com/web/fundamentals/push-notifications/display-a-notification
+* (TODO) https://developers.google.com/web/fundamentals/push-notifications/handling-messages
 
-* https://developers.google.com/web/fundamentals/push-notifications/notification-behaviour
+* (TODO) https://developers.google.com/web/fundamentals/push-notifications/display-a-notification
+
+* (TODO) https://developers.google.com/web/fundamentals/push-notifications/notification-behaviour
 
 * https://developers.google.com/web/fundamentals/push-notifications/common-notification-patterns
 
