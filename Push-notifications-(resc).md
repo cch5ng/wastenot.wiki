@@ -60,7 +60,7 @@ https://developers.google.com/web/fundamentals/push-notifications/subscribing-a-
 
    * think this is more informational and most of these steps should be abstracted by web-push lib
 
-* (TODO) https://developers.google.com/web/fundamentals/push-notifications/handling-messages
+* X-(done) https://developers.google.com/web/fundamentals/push-notifications/handling-messages
 
 * (TODO) https://developers.google.com/web/fundamentals/push-notifications/display-a-notification
 
