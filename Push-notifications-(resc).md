@@ -62,7 +62,7 @@ https://developers.google.com/web/fundamentals/push-notifications/subscribing-a-
 
 * X-(done) https://developers.google.com/web/fundamentals/push-notifications/handling-messages
 
-* (TODO) https://developers.google.com/web/fundamentals/push-notifications/display-a-notification
+* X-(done) https://developers.google.com/web/fundamentals/push-notifications/display-a-notification
 
 * (TODO) https://developers.google.com/web/fundamentals/push-notifications/notification-behaviour
 
