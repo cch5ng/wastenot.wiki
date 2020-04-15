@@ -77,3 +77,9 @@ https://developers.google.com/web/fundamentals/push-notifications/subscribing-a-
 * https://github.com/web-push-libs/web-push
 
 * https://caniuse.com/#feat=serviceworkers
+
+* https://developer.mozilla.org/en-US/docs/Web/API/ServiceWorkerRegistration/getNotifications
+
+## notes
+
+within SW.js file, I can access the service worker using self; self has access to the registration object for the SW
