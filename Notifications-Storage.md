@@ -11,3 +11,11 @@ probably want a notification table and it should reference at least the shopping
 
 
 think notifications engine should query this table regularly for upcoming notifications (start with just domestic at some limited intervals; then later consider testing for international times)
+
+**to deliver a notification need the following information**
+
+   * notification recipient (user id)
+
+   * item name
+
+   * to send notification timestamp
