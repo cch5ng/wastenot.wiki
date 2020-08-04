@@ -17,3 +17,17 @@ npm WARN deprecated resolve-url@0.2.1: https://github.com/lydell/resolve-url#dep
 npm WARN deprecated urix@0.1.0: Please see https://github.com/lydell/urix#deprecated
 
 ```
+
+------
+
+server
+
+```
+npm WARN deprecated chokidar@2.1.8: Chokidar 2 will break on node v14+. Upgrade to chokidar 3 with 15x less dependencies.
+npm WARN deprecated request@2.88.2: request has been deprecated, see https://github.com/request/request/issues/3142
+npm WARN deprecated fsevents@1.2.13: fsevents 1 will break on node v14+ and could be using insecure binaries. Upgrade to fsevents 2.
+npm WARN deprecated har-validator@5.1.5: this library is no longer supported
+npm WARN deprecated left-pad@1.3.0: use String.prototype.padStart()
+npm WARN deprecated resolve-url@0.2.1: https://github.com/lydell/resolve-url#deprecated
+npm WARN deprecated urix@0.1.0: Please see https://github.com/lydell/urix#deprecated
+```
