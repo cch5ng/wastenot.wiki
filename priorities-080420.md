@@ -14,6 +14,12 @@
 
 ```
 
+* issue with current dev environment
+
+   * doesn't work well bc the edb postgres install does not provide a simple way to use psql with a user other than postgres user...
+
+   * for now build the tables manually; this should not be an issue on heroku bc the hosted postgresql would be able to run the scripts OK; but then I'm not testing the scripts locally... (maybe try)
+
 * clean up .env files
 
    * not sure why I have dupe server properties like DB_USER and PG_USER; possibly the format like PG_USER is used by heroku's postgresql instance but I don't see the var being used in the code currently
