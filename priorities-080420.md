@@ -1,6 +1,8 @@
 
 * old
 
+   * currently missing the seed_db.js file; is this necessary? 
+
 ```
   "scripts": {
     "start": "node ./bin/server",
