@@ -1,3 +1,17 @@
+
+* old
+
+```
+  "scripts": {
+    "start": "node ./bin/server",
+    "dev": "nodemon ./bin/server",
+    "configure": "./bin/configure_db.sh && node seed_db.js",
+    "configure-dev": "npm run configure && npm run dev",
+    "test": "jest"
+  },
+
+```
+
 * clean up .env files
 
    * not sure why I have dupe server properties like DB_USER and PG_USER; possibly the format like PG_USER is used by heroku's postgresql instance but I don't see the var being used in the code currently
