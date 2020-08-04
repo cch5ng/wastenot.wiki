@@ -16,6 +16,10 @@ npm WARN deprecated fsevents@1.2.13: fsevents 1 will break on node v14+ and coul
 npm WARN deprecated resolve-url@0.2.1: https://github.com/lydell/resolve-url#deprecated
 npm WARN deprecated urix@0.1.0: Please see https://github.com/lydell/urix#deprecated
 
+npm notice created a lockfile as package-lock.json. You should commit this file.
+npm WARN notsup Unsupported engine for watchpack-chokidar2@2.0.0: wanted: {"node":"<8.10.0"} (current: {"node":"14.4.0","npm":"6.14.5"})
+npm WARN notsup Not compatible with your version of node/npm: watchpack-chokidar2@2.0.0
+
 ```
 
 ------
