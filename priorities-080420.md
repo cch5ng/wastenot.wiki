@@ -1,3 +1,5 @@
+* try connection uri; think something is wrong with connection attempt
+
 
 * old
 
