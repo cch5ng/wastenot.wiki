@@ -22,6 +22,8 @@
 
 * clean up .env files
 
+   * PGUSER is used by the pg library (node-postgres)
+
    * not sure why I have dupe server properties like DB_USER and PG_USER; possibly the format like PG_USER is used by heroku's postgresql instance but I don't see the var being used in the code currently
 
 * component library
