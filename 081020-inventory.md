@@ -92,6 +92,8 @@ TypeError: Cannot read property 'rowCount' of undefined
 
    * user should not be able to register without OK on terms and agreements
 
+   * look at mit license; check if there is something else I should use
+
 * try test my current shopping list (from last weekend)
 
    * issue is I don't have enough categories; https://www.foodsafety.gov/keep-food-safe/foodkeeper-app
