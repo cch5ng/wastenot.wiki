@@ -2,6 +2,8 @@
 
 think it was POST to http://localhost:3000/api/listItemMap/add
 
+* need to update every instance of db connection to use the new Client
+
 ```
 listening on port 3000
 connected
