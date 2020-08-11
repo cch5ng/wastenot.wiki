@@ -72,6 +72,12 @@ TypeError: Cannot read property 'rowCount' of undefined
 
 ## todo testing
 
+**results**
+
+* issue: no produce
+
+* issue: no dairy
+
 * enter my shopping list from last weekend
 
    * figure out how many items get mapped to expiration category
