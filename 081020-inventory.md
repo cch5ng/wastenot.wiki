@@ -1,5 +1,7 @@
 ## bug on trying to save mapping
 
+think it was POST to http://localhost:3000/api/listItemMap/add
+
 ```
 listening on port 3000
 connected
