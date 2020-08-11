@@ -1,3 +1,13 @@
+## todo testing
+
+* enter my shopping list from last weekend
+
+   * figure out how many items get mapped to expiration category
+
+   * which ones have no mapping
+
+   * which ones actually have a mapping but just don't have an explicit match
+
 ## big items (core functionality)
 
 * try test my current shopping list (from last weekend)
