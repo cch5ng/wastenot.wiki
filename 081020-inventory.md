@@ -2,7 +2,7 @@
 
 * try test my current shopping list (from last weekend)
 
-   * issue is I don't have enough categories
+   * issue is I don't have enough categories; https://www.foodsafety.gov/keep-food-safe/foodkeeper-app
 
    * other issue is how to recognize what people probably mean even if it is not 100% match
 
