@@ -6,7 +6,9 @@
 
    * make sure all necessary lines are uncommented from the 'push' event listener; sometimes they are commented out to avoid having excess noise during testing
 
-   
+   * make sure the browser is configured to allow notifications
+
+   * ensure that the sw got registered after client login 
 
 ### server
 
