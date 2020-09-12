@@ -4,7 +4,7 @@
 
 * /src/sw.js
 
-   * make sure all necessary lines are uncommented from the 'push' event listener; sometimes they are commented out to avoid having excess noise during testing
+   * **make sure all necessary lines are uncommented from the 'push' event listener; sometimes they are commented out to avoid having excess noise during testing; mainly the call to `sendNotification()`**
 
    * make sure the browser is configured to allow notifications
 
