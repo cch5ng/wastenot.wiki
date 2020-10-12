@@ -12,6 +12,8 @@
 
    * notifications setup
 
+* support
+
 * signup
 
 * login
@@ -24,5 +26,4 @@
 
 * about
 
-* support
 
