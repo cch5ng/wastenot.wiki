@@ -8,6 +8,8 @@
 
    * http://www.passportjs.org/docs/configure/
 
+   * https://github.com/cfsghost/passport-github/blob/master/examples/login/app.js
+
    * older one was updated about 3 yrs ago vs 6 months ago
 
 * github
