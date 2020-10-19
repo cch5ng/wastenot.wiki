@@ -14,6 +14,10 @@
 
    * utils > map_expiration_dates > getExpirationCategory() is faulty
 
+   * maybe allow for multiple matches but also have something like most popular sorting order for overlapping categories (like raw eggs vs boiled eggs)
+
+   * or just focus on raw, uncooked food expiration dates for this time
+
 * would like to modify the last step of the setup mapping process so that if the match is not great, try to filter the options the users would see
 
 * how to handle the case where the mapping might fail bc the user's terminology might not match the category by any words; but there should still be a relationship there? (edge?)
