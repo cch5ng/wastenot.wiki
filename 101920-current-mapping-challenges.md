@@ -15,3 +15,9 @@
 * would like to modify the last step of the setup mapping process so that if the match is not great, try to filter the options the users would see
 
 * how to handle the case where the mapping might fail bc the user's terminology might not match the category by any words; but there should still be a relationship there? (edge?)
+
+## ui or usability issues
+
+* the mapping setup process is probably not really clear to the user (what is going on and why is it needed/beneficial)
+
+* the alerts list could get really cluttered so try to think about how to minimize or sort or filter the content for max usefulness
