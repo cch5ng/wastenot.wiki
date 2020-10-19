@@ -12,6 +12,8 @@
 
 * sometimes the mapping that occurs in the setup process is not actually the best mapping
 
+   * utils > map_expiration_dates > getExpirationCategory() is faulty
+
 * would like to modify the last step of the setup mapping process so that if the match is not great, try to filter the options the users would see
 
 * how to handle the case where the mapping might fail bc the user's terminology might not match the category by any words; but there should still be a relationship there? (edge?)
