@@ -16,6 +16,13 @@ japanese stationary; was thinking initially about light green (for kind of fresh
 
 * heading font color: ???
 
+
+------
+
+## misc
+
+https://stackoverflow.com/questions/20340138/remove-blue-border-from-css-custom-styled-button-in-chrome
+
 * button background color: #79bae5 or #87cfff or #6ca5cc or #9fd8ff
 
 ## fonts
