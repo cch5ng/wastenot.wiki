@@ -14,4 +14,8 @@ japanese stationary; was thinking initially about light green (for kind of fresh
 
 * regular text color: #283e4c or #365266 or #283e4c (concept of charcoal grey but these are sort of more light blue based)
 
+* heading font color: ???
+
+* button background color: #79bae5 or #87cfff or #6ca5cc or #9fd8ff
+
 
