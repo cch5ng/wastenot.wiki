@@ -18,4 +18,22 @@ japanese stationary; was thinking initially about light green (for kind of fresh
 
 * button background color: #79bae5 or #87cfff or #6ca5cc or #9fd8ff
 
+## fonts
+
+possible fonts
+
+https://fonts.google.com/specimen/Indie+Flower?preview.text=Waste%20Not&preview.text_type=custom
+
+https://fonts.google.com/specimen/Shadows+Into+Light?preview.text=Waste%20Not&preview.text_type=custom
+
+https://fonts.google.com/specimen/Architects+Daughter?preview.text=Waste%20Not&preview.text_type=custom
+
+https://fonts.google.com/specimen/Caveat?preview.text=Waste%20Not&preview.text_type=custom
+
+https://fonts.google.com/specimen/Satisfy?preview.text=Waste%20Not&preview.text_type=custom
+
+https://fonts.google.com/specimen/Patrick+Hand?preview.text=Waste%20Not&preview.text_type=custom#standard-styles
+
+https://fonts.google.com/specimen/Comic+Neue?preview.text=Waste%20Not&preview.text_type=custom
+
 
