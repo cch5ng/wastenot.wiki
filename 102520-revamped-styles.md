@@ -6,4 +6,10 @@ japanese stationary; was thinking initially about light green (for kind of fresh
 
 * header background: #ffb787
 
+* header font color: #5e90b2 (something light blue but not glaring off the peach)
+
 * desktop main background: #fff4e6
+
+* form border colors: in range from #87cfff down to #c3e7ff
+
+
