@@ -16,15 +16,6 @@ japanese stationary; was thinking initially about light green (for kind of fresh
 
 * heading font color: ???
 
-
-------
-
-## misc
-
-https://stackoverflow.com/questions/20340138/remove-blue-border-from-css-custom-styled-button-in-chrome
-
-* button background color: #79bae5 or #87cfff or #6ca5cc or #9fd8ff
-
 ## fonts
 
 possible fonts
@@ -42,5 +33,15 @@ https://fonts.google.com/specimen/Satisfy?preview.text=Waste%20Not&preview.text_
 https://fonts.google.com/specimen/Patrick+Hand?preview.text=Waste%20Not&preview.text_type=custom#standard-styles
 
 https://fonts.google.com/specimen/Comic+Neue?preview.text=Waste%20Not&preview.text_type=custom
+
+------
+
+## misc
+
+https://stackoverflow.com/questions/20340138/remove-blue-border-from-css-custom-styled-button-in-chrome
+
+https://www.robinwieruch.de/react-css-modules
+
+* button background color: #79bae5 or #87cfff or #6ca5cc or #9fd8ff
 
 
