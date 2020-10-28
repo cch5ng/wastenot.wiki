@@ -1,5 +1,7 @@
 * typescript import doesn't appear to work with .scss files
 
+   * currently using: https://github.com/seek-oss/css-modules-typescript-loader#readme
+
 todo
 
 * https://github.com/gajus/babel-plugin-react-css-modules
