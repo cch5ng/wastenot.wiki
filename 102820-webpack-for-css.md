@@ -1,13 +1,18 @@
-typescript import css module issue
+* typescript import doesn't appear to work with .scss files
+
+todo
+
+* https://github.com/gajus/babel-plugin-react-css-modules
+
+------
+
+X-typescript import css module issue
 
 * https://stackoverflow.com/questions/40382842/cant-import-css-scss-modules-typescript-says-cannot-find-module
 
    * try the 44 vote solution
 
 
-todo
-
-* https://github.com/gajus/babel-plugin-react-css-modules
 
 
 evaluating currently
