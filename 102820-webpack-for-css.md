@@ -8,6 +8,10 @@ evaluating currently
 
 * https://medium.com/@sapegin/css-modules-with-typescript-and-webpack-6b221ebe5f10
 
+* https://github.com/Jimdo/typings-for-css-modules-loader
+
+   * unclear if this is really necessary
+
 * due to error from .tsx file like:
 
 ` Cannot find module './Alerts.css' or its corresponding type declarations`
