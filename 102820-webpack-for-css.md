@@ -1,3 +1,14 @@
+
+evaluating currently
+
+https://medium.com/@sapegin/css-modules-with-typescript-and-webpack-6b221ebe5f10
+
+due to error from .tsx file like:
+
+` Cannot find module './Alerts.css' or its corresponding type declarations`
+
+---
+
 https://github.com/gajus/babel-plugin-react-css-modules
 
    * in sum, webpack should now be supporting sass files and postcss/autoprefixer plugin
