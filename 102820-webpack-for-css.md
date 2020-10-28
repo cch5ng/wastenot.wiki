@@ -1,3 +1,9 @@
+typescript import css module issue
+
+* https://stackoverflow.com/questions/40382842/cant-import-css-scss-modules-typescript-says-cannot-find-module
+
+   * try the 44 vote solution
+
 
 todo
 
