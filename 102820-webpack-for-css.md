@@ -1,3 +1,11 @@
+https://github.com/gajus/babel-plugin-react-css-modules
+
+   * in sum, webpack should now be supporting sass files and postcss/autoprefixer plugin
+
+   * think I would like to add on some support for css modules, looking at
+
+      * https://github.com/gajus/babel-plugin-react-css-modules
+
 https://hackernoon.com/a-tale-of-webpack-4-and-how-to-finally-configure-it-in-the-right-way-4e94c8e7e5c1
 
 https://webpack.js.org/loaders/postcss-loader/
