@@ -18,8 +18,27 @@ green cabbage (no match)
 hot dogs => hot dogs (opened)
 
 
+------
 
+## removed from expiration dict
 
+```
+  'eggs (cracked yolks, whites)': {
+    refrigerator: '2 - 4 days',
+    refrigeratorInt: 172800000,
+    freezer: '1 year',
+    keyWords: [ 'egg whites', 'egg yolks' ],
+    category: 'protein'
+  },
+  'eggs (hard-boiled)': {
+    refrigerator: '1 week',
+    refrigeratorInt: 604800000,
+    freezer: null,
+    keyWords: [ 'hard-boiled eggs', 'hard-cooked eggs', 'hard boiled eggs' ],
+    category: 'protein'
+  },
+
+```
 
 
 ------
