@@ -24,3 +24,7 @@
 
 * category mapping to expiration
 
+* I don't remember where the default drop down list options are coming from the new shopping list form (think it is saved in case the user runs the mapping test)
+
+   * test what happens if the mapping test is never run
+
