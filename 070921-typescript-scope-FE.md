@@ -8,3 +8,10 @@ files to convert to typescript
    * /utils/utils.js
 * /utils/hooks/* (one file)
 
+---
+something broke relative to the store
+
+https://redux.js.org/usage/usage-with-typescript
+
+
+
