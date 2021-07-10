@@ -15,5 +15,12 @@ useSelector on ShoppingLists broke
 
 https://redux.js.org/usage/usage-with-typescript
 
+---
+resc
+
+https://github.com/reduxjs/cra-template-redux-typescript
+
+* look at their store and also index.js especially
+
 
 
