@@ -12,8 +12,13 @@ files to convert to typescript
 * /Settings/settingsSlice.js
 * /ShoppingLists/shoppingListsSlice.js
 * /utils/* (many files, 7-10)
-   * /utils/utils.js
-* /utils/hooks/* (one file)
+   * utils.js
+   * parseTimezones.js
+   * http_requests.js
+   * expiration_dates.js
+   * db_timezone.js
+   * map_expiration_dates.js
+* /utils/hooks/UseLists.js (one file)
 
 ---
 something broke relative to the store
