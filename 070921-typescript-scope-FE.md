@@ -21,6 +21,11 @@ files to convert to typescript
 * /utils/hooks/UseLists.js (one file)
 
 ---
+look at handling error on fetch using async/await
+   * actual error
+   * contrived error (url bad)
+
+---
 something broke relative to the store
 
 useSelector on ShoppingLists broke
