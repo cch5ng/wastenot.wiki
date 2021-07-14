@@ -39,5 +39,7 @@ https://github.com/reduxjs/cra-template-redux-typescript
 
 * look at their store and also index.js especially
 
+https://github.com/microsoft/TypeScript/issues/ 30473
+
 
 
