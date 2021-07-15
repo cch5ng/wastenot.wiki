@@ -15,6 +15,7 @@ files to convert to typescript
    * X-utils.js
    * parseTimezones.js
    * http_requests.js
+      * https://www.typescriptlang.org/docs/handbook/2/functions.html#parameter-destructuring
    * expiration_dates.js
    * db_timezone.js
    * map_expiration_dates.js
