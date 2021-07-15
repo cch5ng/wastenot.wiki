@@ -34,6 +34,11 @@ useSelector on ShoppingLists broke
 https://redux.js.org/usage/usage-with-typescript
 
 ---
+071521 150p
+
+looked briefly like delete lists was not working but could not reproduce, now working consistently
+
+---
 resc
 
 https://github.com/reduxjs/cra-template-redux-typescript
