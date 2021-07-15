@@ -14,7 +14,8 @@ files to convert to typescript
 * /utils/* (many files, 7-10)
    * X-utils.js
    * parseTimezones.js
-   * http_requests.js
+   * X-http_requests.js
+      * needs test around the push notification related requests
       * https://www.typescriptlang.org/docs/handbook/2/functions.html#parameter-destructuring
    * expiration_dates.js
    * db_timezone.js
