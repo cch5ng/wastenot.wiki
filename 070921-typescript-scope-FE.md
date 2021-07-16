@@ -23,6 +23,7 @@ files to convert to typescript
 * App
 * index
 * 3 *Slice.js files
+* clean up all of the errors
 
 ---
 look at handling error on fetch using async/await
