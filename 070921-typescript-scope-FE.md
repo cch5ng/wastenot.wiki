@@ -20,7 +20,9 @@ files to convert to typescript
    * expiration_dates.js
    * X-db_timezone.js
    * map_expiration_dates.js
-* /utils/hooks/UseLists.js (one file)
+* App
+* index
+* 3 *Slice.js files
 
 ---
 look at handling error on fetch using async/await
