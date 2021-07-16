@@ -18,7 +18,7 @@ files to convert to typescript
       * needs test around the push notification related requests
       * https://www.typescriptlang.org/docs/handbook/2/functions.html#parameter-destructuring
    * expiration_dates.js
-   * db_timezone.js
+   * X-db_timezone.js
    * map_expiration_dates.js
 * /utils/hooks/UseLists.js (one file)
 
