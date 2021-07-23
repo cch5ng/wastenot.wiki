@@ -8,7 +8,7 @@
 
 https://redux-toolkit.js.org/usage/usage-with-typescript#createasyncthunk
 
-## auth slice issues
+## auth slice issues (about 17 remaining)
 
 ```
 /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts
