@@ -4,6 +4,333 @@
 
 * also related to the response from http requests functions; in the function typing, I did not type the response
 
+## auth slice issues
+
+```
+/Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts
+./src/Auth/authSlice.ts
+[tsl] ERROR in /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts(31,68)
+      TS2339: Property 'email' does not exist on type 'void'.
+errors @ client:159
+eval @ socket.js:47
+sock.onmessage @ SockJSClient.js:67
+EventTarget.dispatchEvent @ sockjs.js:170
+eval @ sockjs.js:888
+SockJS._transportMessage @ sockjs.js:886
+EventEmitter.emit @ sockjs.js:86
+WebSocketTransport.ws.onmessage @ sockjs.js:2962
+client:159 /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts
+./src/Auth/authSlice.ts
+[tsl] ERROR in /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts(31,75)
+      TS2339: Property 'password' does not exist on type 'void'.
+errors @ client:159
+eval @ socket.js:47
+sock.onmessage @ SockJSClient.js:67
+EventTarget.dispatchEvent @ sockjs.js:170
+eval @ sockjs.js:888
+SockJS._transportMessage @ sockjs.js:886
+EventEmitter.emit @ sockjs.js:86
+WebSocketTransport.ws.onmessage @ sockjs.js:2962
+client:159 /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts
+./src/Auth/authSlice.ts
+[tsl] ERROR in /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts(35,16)
+      TS2339: Property 'cookie' does not exist on type 'unknown'.
+errors @ client:159
+eval @ socket.js:47
+sock.onmessage @ SockJSClient.js:67
+EventTarget.dispatchEvent @ sockjs.js:170
+eval @ sockjs.js:888
+SockJS._transportMessage @ sockjs.js:886
+EventEmitter.emit @ sockjs.js:86
+WebSocketTransport.ws.onmessage @ sockjs.js:2962
+client:159 /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts
+./src/Auth/authSlice.ts
+[tsl] ERROR in /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts(36,25)
+      TS2339: Property 'cookie' does not exist on type 'unknown'.
+errors @ client:159
+eval @ socket.js:47
+sock.onmessage @ SockJSClient.js:67
+EventTarget.dispatchEvent @ sockjs.js:170
+eval @ sockjs.js:888
+SockJS._transportMessage @ sockjs.js:886
+EventEmitter.emit @ sockjs.js:86
+WebSocketTransport.ws.onmessage @ sockjs.js:2962
+client:159 /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts
+./src/Auth/authSlice.ts
+[tsl] ERROR in /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts(41,23)
+      TS2339: Property 'message' does not exist on type 'unknown'.
+errors @ client:159
+eval @ socket.js:47
+sock.onmessage @ SockJSClient.js:67
+EventTarget.dispatchEvent @ sockjs.js:170
+eval @ sockjs.js:888
+SockJS._transportMessage @ sockjs.js:886
+EventEmitter.emit @ sockjs.js:86
+WebSocketTransport.ws.onmessage @ sockjs.js:2962
+client:159 /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts
+./src/Auth/authSlice.ts
+[tsl] ERROR in /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts(46,62)
+      TS2339: Property 'email' does not exist on type 'void'.
+errors @ client:159
+eval @ socket.js:47
+sock.onmessage @ SockJSClient.js:67
+EventTarget.dispatchEvent @ sockjs.js:170
+eval @ sockjs.js:888
+SockJS._transportMessage @ sockjs.js:886
+EventEmitter.emit @ sockjs.js:86
+WebSocketTransport.ws.onmessage @ sockjs.js:2962
+client:159 /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts
+./src/Auth/authSlice.ts
+[tsl] ERROR in /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts(46,69)
+      TS2339: Property 'password' does not exist on type 'void'.
+errors @ client:159
+eval @ socket.js:47
+sock.onmessage @ SockJSClient.js:67
+EventTarget.dispatchEvent @ sockjs.js:170
+eval @ sockjs.js:888
+SockJS._transportMessage @ sockjs.js:886
+EventEmitter.emit @ sockjs.js:86
+WebSocketTransport.ws.onmessage @ sockjs.js:2962
+client:159 /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts
+./src/Auth/authSlice.ts
+[tsl] ERROR in /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts(50,16)
+      TS2339: Property 'cookie' does not exist on type 'unknown'.
+errors @ client:159
+eval @ socket.js:47
+sock.onmessage @ SockJSClient.js:67
+EventTarget.dispatchEvent @ sockjs.js:170
+eval @ sockjs.js:888
+SockJS._transportMessage @ sockjs.js:886
+EventEmitter.emit @ sockjs.js:86
+WebSocketTransport.ws.onmessage @ sockjs.js:2962
+client:159 /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts
+./src/Auth/authSlice.ts
+[tsl] ERROR in /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts(51,25)
+      TS2339: Property 'cookie' does not exist on type 'unknown'.
+errors @ client:159
+eval @ socket.js:47
+sock.onmessage @ SockJSClient.js:67
+EventTarget.dispatchEvent @ sockjs.js:170
+eval @ sockjs.js:888
+SockJS._transportMessage @ sockjs.js:886
+EventEmitter.emit @ sockjs.js:86
+WebSocketTransport.ws.onmessage @ sockjs.js:2962
+client:159 /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts
+./src/Auth/authSlice.ts
+[tsl] ERROR in /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts(54,25)
+      TS2339: Property 'message' does not exist on type 'unknown'.
+errors @ client:159
+eval @ socket.js:47
+sock.onmessage @ SockJSClient.js:67
+EventTarget.dispatchEvent @ sockjs.js:170
+eval @ sockjs.js:888
+SockJS._transportMessage @ sockjs.js:886
+EventEmitter.emit @ sockjs.js:86
+WebSocketTransport.ws.onmessage @ sockjs.js:2962
+client:159 /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts
+./src/Auth/authSlice.ts
+[tsl] ERROR in /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts(68,56)
+      TS2345: Argument of type '{ cookie: any; }' is not assignable to parameter of type 'string'.
+errors @ client:159
+eval @ socket.js:47
+sock.onmessage @ SockJSClient.js:67
+EventTarget.dispatchEvent @ sockjs.js:170
+eval @ sockjs.js:888
+SockJS._transportMessage @ sockjs.js:886
+EventEmitter.emit @ sockjs.js:86
+WebSocketTransport.ws.onmessage @ sockjs.js:2962
+client:159 /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts
+./src/Auth/authSlice.ts
+[tsl] ERROR in /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts(74,25)
+      TS2339: Property 'message' does not exist on type 'unknown'.
+errors @ client:159
+eval @ socket.js:47
+sock.onmessage @ SockJSClient.js:67
+EventTarget.dispatchEvent @ sockjs.js:170
+eval @ sockjs.js:888
+SockJS._transportMessage @ sockjs.js:886
+EventEmitter.emit @ sockjs.js:86
+WebSocketTransport.ws.onmessage @ sockjs.js:2962
+client:159 /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts
+./src/Auth/authSlice.ts
+[tsl] ERROR in /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts(79,73)
+      TS2345: Argument of type '() => Promise<{ message: any; authStr: string; } | { message: string; authStr?: undefined; }>' is not assignable to parameter of type 'AsyncThunkPayloadCreator<{ message: any; authStr: string; }, void, {}>'.
+  Type 'Promise<{ message: any; authStr: string; } | { message: string; authStr?: undefined; }>' is not assignable to type 'MaybePromise<RejectWithValue<unknown, unknown> | { message: any; authStr: string; }>'.
+    Type 'Promise<{ message: any; authStr: string; } | { message: string; authStr?: undefined; }>' is not assignable to type 'Promise<RejectWithValue<unknown, unknown> | { message: any; authStr: string; }>'.
+      Type '{ message: any; authStr: string; } | { message: string; authStr?: undefined; }' is not assignable to type 'RejectWithValue<unknown, unknown> | { message: any; authStr: string; }'.
+        Type '{ message: string; authStr?: undefined; }' is not assignable to type 'RejectWithValue<unknown, unknown> | { message: any; authStr: string; }'.
+          Type '{ message: string; authStr?: undefined; }' is not assignable to type '{ message: any; authStr: string; }'.
+            Property 'authStr' is optional in type '{ message: string; authStr?: undefined; }' but required in type '{ message: any; authStr: string; }'.
+errors @ client:159
+eval @ socket.js:47
+sock.onmessage @ SockJSClient.js:67
+EventTarget.dispatchEvent @ sockjs.js:170
+eval @ sockjs.js:888
+SockJS._transportMessage @ sockjs.js:886
+EventEmitter.emit @ sockjs.js:86
+WebSocketTransport.ws.onmessage @ sockjs.js:2962
+client:159 /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts
+./src/Auth/authSlice.ts
+[tsl] ERROR in /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts(86,65)
+      TS2345: Argument of type '{ cookie: string; }' is not assignable to parameter of type 'string'.
+errors @ client:159
+eval @ socket.js:47
+sock.onmessage @ SockJSClient.js:67
+EventTarget.dispatchEvent @ sockjs.js:170
+eval @ sockjs.js:888
+SockJS._transportMessage @ sockjs.js:886
+EventEmitter.emit @ sockjs.js:86
+WebSocketTransport.ws.onmessage @ sockjs.js:2962
+client:159 /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts
+./src/Auth/authSlice.ts
+[tsl] ERROR in /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts(90,25)
+      TS2339: Property 'message' does not exist on type 'unknown'.
+errors @ client:159
+eval @ socket.js:47
+sock.onmessage @ SockJSClient.js:67
+EventTarget.dispatchEvent @ sockjs.js:170
+eval @ sockjs.js:888
+SockJS._transportMessage @ sockjs.js:886
+EventEmitter.emit @ sockjs.js:86
+WebSocketTransport.ws.onmessage @ sockjs.js:2962
+client:159 /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts
+./src/Auth/authSlice.ts
+[tsl] ERROR in /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts(115,5)
+      TS2464: A computed property name must be of type 'string', 'number', 'symbol', or 'any'.
+errors @ client:159
+eval @ socket.js:47
+sock.onmessage @ SockJSClient.js:67
+EventTarget.dispatchEvent @ sockjs.js:170
+eval @ sockjs.js:888
+SockJS._transportMessage @ sockjs.js:886
+EventEmitter.emit @ sockjs.js:86
+WebSocketTransport.ws.onmessage @ sockjs.js:2962
+client:159 /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts
+./src/Auth/authSlice.ts
+[tsl] ERROR in /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts(119,5)
+      TS2464: A computed property name must be of type 'string', 'number', 'symbol', or 'any'.
+errors @ client:159
+eval @ socket.js:47
+sock.onmessage @ SockJSClient.js:67
+EventTarget.dispatchEvent @ sockjs.js:170
+eval @ sockjs.js:888
+SockJS._transportMessage @ sockjs.js:886
+EventEmitter.emit @ sockjs.js:86
+WebSocketTransport.ws.onmessage @ sockjs.js:2962
+client:159 /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts
+./src/Auth/authSlice.ts
+[tsl] ERROR in /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts(126,5)
+      TS2464: A computed property name must be of type 'string', 'number', 'symbol', or 'any'.
+errors @ client:159
+eval @ socket.js:47
+sock.onmessage @ SockJSClient.js:67
+EventTarget.dispatchEvent @ sockjs.js:170
+eval @ sockjs.js:888
+SockJS._transportMessage @ sockjs.js:886
+EventEmitter.emit @ sockjs.js:86
+WebSocketTransport.ws.onmessage @ sockjs.js:2962
+client:159 /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts
+./src/Auth/authSlice.ts
+[tsl] ERROR in /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts(132,5)
+      TS2464: A computed property name must be of type 'string', 'number', 'symbol', or 'any'.
+errors @ client:159
+eval @ socket.js:47
+sock.onmessage @ SockJSClient.js:67
+EventTarget.dispatchEvent @ sockjs.js:170
+eval @ sockjs.js:888
+SockJS._transportMessage @ sockjs.js:886
+EventEmitter.emit @ sockjs.js:86
+WebSocketTransport.ws.onmessage @ sockjs.js:2962
+client:159 /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts
+./src/Auth/authSlice.ts
+[tsl] ERROR in /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts(136,5)
+      TS2464: A computed property name must be of type 'string', 'number', 'symbol', or 'any'.
+errors @ client:159
+eval @ socket.js:47
+sock.onmessage @ SockJSClient.js:67
+EventTarget.dispatchEvent @ sockjs.js:170
+eval @ sockjs.js:888
+SockJS._transportMessage @ sockjs.js:886
+EventEmitter.emit @ sockjs.js:86
+WebSocketTransport.ws.onmessage @ sockjs.js:2962
+client:159 /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts
+./src/Auth/authSlice.ts
+[tsl] ERROR in /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts(144,5)
+      TS2464: A computed property name must be of type 'string', 'number', 'symbol', or 'any'.
+errors @ client:159
+eval @ socket.js:47
+sock.onmessage @ SockJSClient.js:67
+EventTarget.dispatchEvent @ sockjs.js:170
+eval @ sockjs.js:888
+SockJS._transportMessage @ sockjs.js:886
+EventEmitter.emit @ sockjs.js:86
+WebSocketTransport.ws.onmessage @ sockjs.js:2962
+client:159 /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts
+./src/Auth/authSlice.ts
+[tsl] ERROR in /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts(150,5)
+      TS2464: A computed property name must be of type 'string', 'number', 'symbol', or 'any'.
+errors @ client:159
+eval @ socket.js:47
+sock.onmessage @ SockJSClient.js:67
+EventTarget.dispatchEvent @ sockjs.js:170
+eval @ sockjs.js:888
+SockJS._transportMessage @ sockjs.js:886
+EventEmitter.emit @ sockjs.js:86
+WebSocketTransport.ws.onmessage @ sockjs.js:2962
+client:159 /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts
+./src/Auth/authSlice.ts
+[tsl] ERROR in /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts(154,5)
+      TS2464: A computed property name must be of type 'string', 'number', 'symbol', or 'any'.
+errors @ client:159
+eval @ socket.js:47
+sock.onmessage @ SockJSClient.js:67
+EventTarget.dispatchEvent @ sockjs.js:170
+eval @ sockjs.js:888
+SockJS._transportMessage @ sockjs.js:886
+EventEmitter.emit @ sockjs.js:86
+WebSocketTransport.ws.onmessage @ sockjs.js:2962
+client:159 /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts
+./src/Auth/authSlice.ts
+[tsl] ERROR in /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts(162,5)
+      TS2464: A computed property name must be of type 'string', 'number', 'symbol', or 'any'.
+errors @ client:159
+eval @ socket.js:47
+sock.onmessage @ SockJSClient.js:67
+EventTarget.dispatchEvent @ sockjs.js:170
+eval @ sockjs.js:888
+SockJS._transportMessage @ sockjs.js:886
+EventEmitter.emit @ sockjs.js:86
+WebSocketTransport.ws.onmessage @ sockjs.js:2962
+client:159 /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts
+./src/Auth/authSlice.ts
+[tsl] ERROR in /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts(168,5)
+      TS2464: A computed property name must be of type 'string', 'number', 'symbol', or 'any'.
+errors @ client:159
+eval @ socket.js:47
+sock.onmessage @ SockJSClient.js:67
+EventTarget.dispatchEvent @ sockjs.js:170
+eval @ sockjs.js:888
+SockJS._transportMessage @ sockjs.js:886
+EventEmitter.emit @ sockjs.js:86
+WebSocketTransport.ws.onmessage @ sockjs.js:2962
+client:159 /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts
+./src/Auth/authSlice.ts
+[tsl] ERROR in /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts(172,5)
+      TS2464: A computed property name must be of type 'string', 'number', 'symbol', or 'any'.
+errors @ client:159
+eval @ socket.js:47
+sock.onmessage @ SockJSClient.js:67
+EventTarget.dispatchEvent @ sockjs.js:170
+eval @ sockjs.js:888
+SockJS._transportMessage @ sockjs.js:886
+EventEmitter.emit @ sockjs.js:86
+WebSocketTransport.ws.onmessage @ sockjs.js:2962
+client:159 /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts
+./src/Auth/authSlice.ts
+[tsl] ERROR in /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts(179,5)
+      TS2464: A computed property name must be of type 'string', 'number', 'symbol', or 'any'.
+```
+
 ## resc
 
 https://kentcdodds.com/blog/using-fetch-with-type-script
