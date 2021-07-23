@@ -4,6 +4,10 @@
 
 * also related to the response from http requests functions; in the function typing, I did not type the response
 
+## most auth slice issues related to following
+
+https://redux-toolkit.js.org/usage/usage-with-typescript#createasyncthunk
+
 ## auth slice issues
 
 ```
