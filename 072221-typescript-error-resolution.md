@@ -348,3 +348,12 @@ https://redux-toolkit.js.org/tutorials/typescript
 * https://redux-toolkit.js.org/usage/usage-with-typescript#type-safety-with-extrareducers
 
 * https://github.com/reduxjs/redux-toolkit/issues/ 478
+
+------
+
+```
+/Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts
+./src/Auth/authSlice.ts
+[tsl] ERROR in /Users/carolchung/programming/projects/wastenot/client/src/Auth/authSlice.ts(109,5)
+      TS2464: A computed property name must be of type 'string', 'number', 'symbol', or 'any'.
+```
