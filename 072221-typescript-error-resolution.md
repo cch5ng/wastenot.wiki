@@ -342,3 +342,9 @@ https://kentcdodds.com/blog/using-fetch-with-type-script
 https://redux.js.org/usage/usage-with-typescript
 
 https://redux-toolkit.js.org/tutorials/typescript
+
+------
+
+* https://redux-toolkit.js.org/usage/usage-with-typescript#type-safety-with-extrareducers
+
+* https://github.com/reduxjs/redux-toolkit/issues/ 478
