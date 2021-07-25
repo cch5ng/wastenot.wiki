@@ -349,6 +349,8 @@ https://redux-toolkit.js.org/tutorials/typescript
 
 * https://github.com/reduxjs/redux-toolkit/issues/ 478
 
+* https://blog.logrocket.com/using-typescript-with-redux-toolkit/
+
 ------
 
 ```
