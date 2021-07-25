@@ -374,3 +374,9 @@ https://redux-toolkit.js.org/tutorials/typescript
   Overload 2 of 2, '(type: string, reducer: CaseReducer<AuthState, { payload: RegisterPayloadFail; type: string; }>): ActionReducerMapBuilder<AuthState>', gave the following error.
     Argument of type 'AsyncThunkRejectedActionCreator<AuthParams, {}>' is not assignable to parameter of type 'string'.
 ```
+
+------
+
+072521
+
+test changes for auth reducers in authSlice (async)
