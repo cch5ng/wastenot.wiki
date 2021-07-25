@@ -349,7 +349,7 @@ https://redux-toolkit.js.org/tutorials/typescript
 
 * https://github.com/reduxjs/redux-toolkit/issues/ 478
 
-* https://blog.logrocket.com/using-typescript-with-redux-toolkit/
+* https://blog.scottlogic.com/2020/10/01/reducer-builder.html
 
 ------
 
